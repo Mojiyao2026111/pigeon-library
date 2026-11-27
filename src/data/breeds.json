@@ -220,12 +220,11 @@
       "racing"
     ],
     "origin": [
-      "竞翔贺姆鸽是近代赛鸽运动的基础品种，通称信鸽或赛鸽。它形成于19世纪的比利时：当地养鸽者把司墨尔鸽、屈缪莱鸽、卡里欧鸽（邮鸽）等以归巢能力见长的古老鸽系相互杂交，只保留速度快、定向准的后代。",
-      "19世纪中叶，比利时出现固定放飞点、统一计时的有组织竞翔；铁路让鸽子能低成本运到远处放飞，机械计时钟则保证了成绩的准确性。此后这一鸽系随赛事传入法国、荷兰、英国等地，成为现代赛鸽的主体血统。"
+      "竞翔贺姆鸽是近代赛鸽运动的基础品种，通称信鸽或赛鸽。该品种由司墨尔鸽、屈缪莱鸽、卡里欧鸽（邮鸽）、特拉贡鸽、霍斯曼鸽等以归巢能力见长的古老鸽系杂交选育而成。",
+      "19世纪初，比利时已出现城际长距离竞翔：1818 年有一场赛程约 160 公里（100 英里）的长距离比赛，1820 年有巴黎至列日的比赛，1823 年有伦敦至比利时的比赛。随着铁路运输发展，鸽子可以被运往更远的司放点。1881 年，图卢兹至布鲁塞尔的全国赛（Concours National）创办。这项运动随后传入法国、德国、荷兰、美国等地，竞翔贺姆鸽成为现代赛鸽的主体血统。"
     ],
     "history": [
-      "据科普中国词条，18世纪初比利时安特卫普已有育种者把岩鸽与波斯传信鸽、翻飞鸽等杂交，被视作赛鸽的早期源头。这一人物与年代只见于中文科普资料，英文资料未提及，具体细节待核实。",
-      "19世纪中叶竞翔运动兴起后，选育目标从「能把信带回去」转为「能比别人先回来」，体型、翅型、肌肉与羽毛状态的评判标准也随之形成。",
+      "竞翔运动兴起后，选育目标从「能把信带回去」转为「能比别人先回来」，体型、翅型、肌肉与羽毛状态的评判标准也随之形成。",
       "两次世界大战期间，信鸽被大量用于前线通信，在无线电不可用或不便使用时承担传递任务；战后赛鸽运动扩展到欧洲以外的地区，逐步发展为今天的国际赛事体系。"
     ],
     "appearance": [
@@ -248,7 +247,7 @@
       "鸽舍要求通风、干燥、光照稳定，并控制饲养密度。休整期降低训练强度，让鸽子有完整的换羽与恢复时间。"
     ],
     "coverImage": "/images/breeds/racing-homer.webp",
-    "summary": "近代赛鸽运动的基础品种，19世纪形成于比利时，由多种归巢鸽系杂交选育而成。以归巢能力强、速度快、耐力好著称，羽色以灰和雨点为主。",
+    "summary": "近代赛鸽运动的重要基础品种，由多种归巢鸽系杂交选育而成。以归巢能力强、速度快、耐力好著称，羽色以灰和雨点为主。",
     "sources": [
       {
         "title": "竞翔贺姆鸽（科普中国科学百科词条）",
@@ -256,14 +255,24 @@
         "url": "https://cloud.kepuchina.cn/newSearch/imgText?id=6974123330198056960"
       },
       {
-        "title": "Racing Homer Pigeons：History of racing Homer Pigeons",
-        "publisher": "racinghomer.com",
-        "url": "https://racinghomer.com"
+        "title": "pigeon racing（赛鸽运动词条）",
+        "publisher": "Encyclopædia Britannica",
+        "url": "https://www.britannica.com/animal/pigeon-racing"
       },
       {
-        "title": "Racing Homer（品种条目）",
+        "title": "1911 Encyclopædia Britannica/Pigeon-flying（第 11 版「赛鸽」条目）",
+        "publisher": "Wikisource（公有领域原文转录）",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Pigeon-flying"
+      },
+      {
+        "title": "Doping in Racing Pigeons (Columba livia domestica): A Review and Actual Situation in Belgium, a Leading Country in This Field",
+        "publisher": "Veterinary Sciences 9(2): 42（MDPI，2022）",
+        "url": "https://www.mdpi.com/2306-7381/9/2/42"
+      },
+      {
+        "title": "Pigeon racing（赛鸽运动条目）",
         "publisher": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Racing_Homer"
+        "url": "https://en.wikipedia.org/wiki/Pigeon_racing"
       }
     ],
     "status": "pending"
