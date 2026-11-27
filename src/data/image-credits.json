@@ -1,0 +1,62 @@
+{
+  "king-pigeon": {
+    "file": "King pigeons.jpg",
+    "author": "Graham Manning",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_pigeons.jpg",
+    "originalSize": "2136×1660",
+    "processing": "按 16:10 居中裁剪（顶部对齐，脚部出画），缩放至 800×500，转 WebP（quality 85）",
+    "modified": true
+  },
+  "racing-homer": {
+    "file": "Homing pigeon.jpg",
+    "author": "Andreas Trepte",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homing_pigeon.jpg",
+    "originalSize": "1890×1522",
+    "processing": "按 16:10 居中裁剪，缩放至 800×500，转 WebP（quality 85）",
+    "modified": true
+  },
+  "fantail-pigeon": {
+    "file": "Pigeon paon blanc.jpg",
+    "author": "RosElena",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_paon_blanc.jpg",
+    "originalSize": "4320×2432",
+    "processing": "按 16:10 居中裁剪，缩放至 800×500，转 WebP（quality 85）",
+    "modified": true
+  },
+  "basics-biology-01": {
+    "file": "Iridescent black pigeon standing on a rock.jpg",
+    "author": "Grendelkhan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iridescent_black_pigeon_standing_on_a_rock.jpg",
+    "originalSize": "6000×4000",
+    "processing": "按 16:9 裁剪（纵向 45% 处对齐，保留头、尾与双脚），缩放至 800×450，转 WebP（quality 85）",
+    "modified": true
+  },
+  "nutrition-feed-01": {
+    "file": "Birdseedmixture.JPG",
+    "author": "Algont",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birdseedmixture.JPG",
+    "originalSize": "3648×2533",
+    "processing": "按 16:9 居中裁剪，缩放至 800×450，转 WebP（quality 85）",
+    "modified": true
+  },
+  "management-housing-01": {
+    "file": "Pigeons-in-holes.jpg",
+    "author": "BenFrantzDale",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeons-in-holes.jpg",
+    "originalSize": "1246×1010",
+    "processing": "按 16:9 顶部对齐裁剪（保留两整排巢格），缩放至 800×450，转 WebP（quality 85）",
+    "modified": true
+  }
+}

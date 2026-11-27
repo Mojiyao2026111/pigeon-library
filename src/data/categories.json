@@ -1,0 +1,32 @@
+[
+  {
+    "id": "racing",
+    "name": "信鸽及竞翔鸽",
+    "icon": "feather",
+    "desc": "以归巢能力与飞行速度见长的竞翔用鸽。"
+  },
+  {
+    "id": "ornamental",
+    "name": "观赏鸽",
+    "icon": "star",
+    "desc": "以体态、羽色、羽装等外形特征见长的鸽种。"
+  },
+  {
+    "id": "tumbling",
+    "name": "翻滚及飞行表演类",
+    "icon": "refresh",
+    "desc": "具有翻滚、空中技巧等特殊飞行行为。"
+  },
+  {
+    "id": "meat",
+    "name": "肉用鸽",
+    "icon": "layers",
+    "desc": "体型较大、生长较快，以肉质为培育目标。"
+  },
+  {
+    "id": "others",
+    "name": "其他鸽种",
+    "icon": "grid",
+    "desc": "地方品种、实验用鸽及相关类群。"
+  }
+]

@@ -1,0 +1,228 @@
+/* ============================================================
+   鸽子资料汇集库 · 全局样式
+   说明：这里只放「全站共用」的东西（颜色、字体、间距、通用卡片）。
+        某个组件自己的样式，写在它自己的 .vue 文件里。
+   ============================================================ */
+
+/* ---------- 1. 设计变量（想改主色调，只改这里） ---------- */
+:root {
+  /* 品牌色：石板蓝，沉稳、偏学术，不花哨 */
+  --brand: #1f5a7a;
+  --brand-dark: #16455e;
+  --brand-soft: #edf4f9;
+  --brand-line: #d3e2ec;
+
+  /* 文字三级层次 */
+  --ink: #17222e;
+  --ink-2: #4a5b6d;
+  --ink-3: #7b8b9c;
+
+  /* 背景与描边 */
+  --bg: #ffffff;
+  --bg-soft: #f7f9fb;
+  --bg-band: #f2f6f9;
+  --line: #e4e9ef;
+
+  /* 圆角 */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+
+  /* 阴影：克制的层次感 */
+  --shadow-xs: 0 1px 2px rgba(20, 35, 50, 0.05);
+  --shadow-sm: 0 2px 8px rgba(20, 35, 50, 0.06);
+  --shadow-md: 0 8px 24px rgba(20, 35, 50, 0.08);
+  --shadow-lg: 0 18px 40px rgba(20, 35, 50, 0.1);
+
+  /* 布局 */
+  --container: 1160px;
+  --header-h: 68px;
+
+  /* 字体：优先用系统自带的中文字体，加载快、显示稳 */
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+}
+
+/* ---------- 2. 基础重置 ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+ul,
+ol {
+  margin: 0;
+}
+
+/* 段落排版：让浏览器尽量避免「最后一行只剩一两个字」的孤字（不支持的浏览器会自动忽略） */
+p {
+  text-wrap: pretty;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* 键盘 Tab 键聚焦时给一个清晰的描边（鼠标点击不会出现，不影响观感） */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- 3. 布局容器 ---------- */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+}
+
+/* ---------- 4. 区块通用样式 ---------- */
+.section {
+  padding: 68px 0;
+}
+
+.section--soft {
+  background: var(--bg-soft);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+/* 顶部导航是吸顶的，锚点跳转时要留出它的高度，否则标题被挡住 */
+section[id] {
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+/* ---------- 5. 通用卡片 ---------- */
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-xs);
+}
+
+/* ---------- 6. 通用按钮 ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 20px;
+  height: 44px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 0.18s ease, border-color 0.18s ease,
+    color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn--primary {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+  box-shadow: 0 2px 6px rgba(31, 90, 122, 0.22);
+}
+
+.btn--primary:hover {
+  background: var(--brand-dark);
+  border-color: var(--brand-dark);
+}
+
+.btn--primary:active {
+  transform: translateY(1px);
+}
+
+/* 次要按钮：白底描边，用在“返回首页”这类次要操作上 */
+.btn--ghost {
+  background: #fff;
+  border-color: var(--line);
+  color: var(--ink-2);
+}
+
+.btn--ghost:hover {
+  border-color: var(--brand-line);
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+/* ---------- 7. 无障碍：只给读屏软件看的文字 ---------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- 8. 手机适配 ---------- */
+@media (max-width: 820px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+}

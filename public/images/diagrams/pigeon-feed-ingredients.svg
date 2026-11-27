@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="fiTitle fiDesc">
+  <title id="fiTitle">鸽子饲料原料分类示意</title>
+  <desc id="fiDesc">按谷物类、豆类、油料种子类三组列举常见饲料原料外形：谷物类为玉米、小麦、高粱；豆类为豌豆、绿豆、蚕豆；油料种子类为葵花籽、花生仁、亚麻籽。</desc>
+
+  <rect width="1200" height="675" fill="#ffffff"/>
+
+  <g font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','Hiragino Sans GB',sans-serif">
+
+    <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="600" fill="#1f3543">鸽子常用饲料原料分类（示意）</text>
+    <text x="600" y="70" text-anchor="middle" font-size="13" fill="#6b7f8c">按原料类别举例，仅用于辨认外形</text>
+
+    <rect x="60" y="100" width="360" height="500" rx="10" fill="#fbfcfd" stroke="#d9e3ea" stroke-width="1.4"/>
+    <rect x="440" y="100" width="360" height="500" rx="10" fill="#fbfcfd" stroke="#d9e3ea" stroke-width="1.4"/>
+    <rect x="820" y="100" width="360" height="500" rx="10" fill="#fbfcfd" stroke="#d9e3ea" stroke-width="1.4"/>
+
+    <g text-anchor="middle" font-size="20" font-weight="600" fill="#1f3543">
+      <text x="240" y="146">谷物类</text>
+      <text x="620" y="146">豆类</text>
+      <text x="1000" y="146">油料种子类</text>
+    </g>
+    <g stroke="#c9d8e3" stroke-width="1.8">
+      <line x1="214" y1="162" x2="266" y2="162"/>
+      <line x1="594" y1="162" x2="646" y2="162"/>
+      <line x1="974" y1="162" x2="1026" y2="162"/>
+    </g>
+
+    <!-- ===== 谷物类 ===== -->
+    <g fill="#e3b84a" stroke="#c79b2e" stroke-width="1.1">
+      <ellipse cx="171" cy="241" rx="15" ry="10.5" transform="rotate(-14 171 241)"/>
+      <ellipse cx="193" cy="231" rx="15" ry="10.5" transform="rotate(6 193 231)"/>
+      <ellipse cx="187" cy="253" rx="14" ry="9.5" transform="rotate(-6 187 253)"/>
+    </g>
+    <g stroke="#d09b22" stroke-width="1.3" fill="none" stroke-linecap="round">
+      <path d="M 163 246 C 168 249, 174 248, 177 245"/>
+      <path d="M 187 237 C 191 240, 197 239, 200 236"/>
+    </g>
+    <text x="240" y="247" font-size="18" fill="#1f3543">玉米</text>
+
+    <g fill="#d8bd8c" stroke="#b99a63" stroke-width="1.1">
+      <ellipse cx="173" cy="386" rx="13" ry="8" transform="rotate(-28 173 386)"/>
+      <ellipse cx="194" cy="374" rx="13" ry="8" transform="rotate(-10 194 374)"/>
+      <ellipse cx="186" cy="396" rx="12" ry="7" transform="rotate(6 186 396)"/>
+    </g>
+    <g stroke="#a98a55" stroke-width="1.3" fill="none" stroke-linecap="round">
+      <line x1="166" y1="391" x2="178" y2="381"/>
+      <line x1="190" y1="379" x2="200" y2="371"/>
+      <line x1="180" y1="398" x2="192" y2="391"/>
+    </g>
+    <text x="240" y="392" font-size="18" fill="#1f3543">小麦</text>
+
+    <g fill="#a8623f" stroke="#84482c" stroke-width="1.1">
+      <circle cx="173" cy="531" r="9.5"/>
+      <circle cx="195" cy="519" r="9.5"/>
+      <circle cx="187" cy="543" r="9"/>
+    </g>
+    <g fill="#5a2f1e">
+      <circle cx="173" cy="531" r="2.6"/>
+      <circle cx="195" cy="519" r="2.6"/>
+      <circle cx="187" cy="543" r="2.4"/>
+    </g>
+    <text x="240" y="537" font-size="18" fill="#1f3543">高粱</text>
+
+    <!-- ===== 豆类 ===== -->
+    <g fill="#c8cc77" stroke="#a8ac55" stroke-width="1.1">
+      <circle cx="551" cy="241" r="14"/>
+      <circle cx="577" cy="231" r="14"/>
+      <circle cx="571" cy="254" r="12"/>
+    </g>
+    <g fill="#b2b660" opacity="0.75">
+      <circle cx="547" cy="237" r="3.4"/>
+      <circle cx="573" cy="227" r="3.4"/>
+    </g>
+    <text x="620" y="247" font-size="18" fill="#1f3543">豌豆</text>
+
+    <g fill="#86a862" stroke="#6b8a4b" stroke-width="1.1">
+      <circle cx="553" cy="386" r="9"/>
+      <circle cx="574" cy="374" r="9"/>
+      <circle cx="568" cy="396" r="8"/>
+      <circle cx="584" cy="391" r="7"/>
+    </g>
+    <text x="620" y="392" font-size="18" fill="#1f3543">绿豆</text>
+
+    <g fill="#c0a878" stroke="#9d8557" stroke-width="1.1">
+      <ellipse cx="550" cy="531" rx="19" ry="13.5" transform="rotate(-8 550 531)"/>
+      <ellipse cx="577" cy="517" rx="18" ry="12.5" transform="rotate(12 577 517)"/>
+    </g>
+    <path d="M 534 533 C 537 526, 544 523, 551 524" fill="none" stroke="#8a7346" stroke-width="2.2"/>
+    <text x="620" y="537" font-size="18" fill="#1f3543">蚕豆</text>
+
+    <!-- ===== 油料种子类 ===== -->
+    <g fill="#4f4a45" stroke="#332f2b" stroke-width="1.1">
+      <ellipse cx="932" cy="244" rx="13" ry="7.5" transform="rotate(-32 932 244)"/>
+      <ellipse cx="957" cy="230" rx="13" ry="7.5" transform="rotate(-18 957 230)"/>
+      <ellipse cx="950" cy="255" rx="12" ry="7" transform="rotate(-42 950 255)"/>
+    </g>
+    <g stroke="#d9d4cc" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <line x1="922" y1="251" x2="941" y2="237"/>
+      <line x1="947" y1="237" x2="966" y2="223"/>
+      <line x1="940" y1="262" x2="959" y2="248"/>
+    </g>
+    <text x="1000" y="247" font-size="18" fill="#1f3543">葵花籽</text>
+
+    <path d="M 933 380 C 933 370, 942 366, 949 369 C 952 371, 958 371, 961 369 C 968 366, 977 370, 977 380 C 977 390, 968 394, 961 391 C 958 389, 952 389, 949 391 C 942 394, 933 390, 933 380 Z"
+          fill="#d7a468" stroke="#b3813f" stroke-width="1.1"/>
+    <path d="M 949 369 C 951 374, 951 386, 949 391" fill="none" stroke="#b3813f" stroke-width="1"/>
+    <path d="M 961 369 C 959 374, 959 386, 961 391" fill="none" stroke="#b3813f" stroke-width="1"/>
+    <text x="1000" y="392" font-size="18" fill="#1f3543">花生仁</text>
+
+    <g fill="#a9763f" stroke="#875c2d" stroke-width="1.1">
+      <ellipse cx="933" cy="531" rx="11" ry="6" transform="rotate(-20 933 531)"/>
+      <ellipse cx="956" cy="519" rx="11" ry="6" transform="rotate(-5 956 519)"/>
+      <ellipse cx="950" cy="541" rx="10" ry="5.5" transform="rotate(-30 950 541)"/>
+    </g>
+    <text x="1000" y="537" font-size="18" fill="#1f3543">亚麻籽</text>
+
+    <text x="600" y="640" text-anchor="middle" font-size="13" fill="#6b7f8c">说明：本图仅按原料类别列举常见示例，用于辨认外形；不表示推荐配比、饲喂量或营养成分。</text>
+
+  </g>
+</svg>

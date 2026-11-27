@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="paTitle paDesc">
+  <title id="paTitle">家鸽外部结构示意</title>
+  <desc id="paDesc">家鸽侧面外形示意图，以细引线标注头、喙、眼、颈、胸、背、翅、尾、腿、足十个外部部位。</desc>
+
+  <rect width="1200" height="675" fill="#ffffff"/>
+
+  <g font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','Hiragino Sans GB',sans-serif">
+
+    <text x="600" y="38" text-anchor="middle" font-size="26" font-weight="600" fill="#1f3543">家鸽外部结构示意</text>
+    <text x="600" y="64" text-anchor="middle" font-size="13" fill="#6b7f8c">侧面外形图，仅标注十个外部部位</text>
+
+    <!-- 腿与足：先画，上段被身体覆盖 -->
+    <path d="M 690 425 L 690 505" stroke="#b4674a" stroke-width="9" stroke-linecap="round"/>
+    <g stroke="#b4674a" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M 690 505 L 724 514"/>
+      <path d="M 690 505 L 704 524"/>
+      <path d="M 690 505 L 722 507"/>
+      <path d="M 690 505 L 674 516"/>
+    </g>
+
+    <path d="M 933.8 195.9 C 935.8 199.3 921.7 203.7 914.2 206.7 C 906.7 209.7 895.9 210.3 888.7 213.9 C 881.5 217.5 877.0 222.3 871.1 228.3 C 865.2 234.3 857.6 242.0 853.4 249.9 C 849.1 257.9 847.1 266.9 845.6 276.0 C 844.1 285.1 843.3 295.2 844.6 304.8 C 845.9 314.4 850.3 326.6 853.4 333.6 C 856.5 340.7 863.2 339.6 863.2 347.1 C 863.2 354.6 858.0 369.2 853.4 378.6 C 848.8 388.1 844.6 395.7 835.8 403.8 C 827.0 411.9 818.1 420.3 800.5 427.2 C 782.9 434.1 756.4 441.3 729.9 445.2 C 703.4 449.1 673.4 451.5 641.7 450.6 C 610.0 449.7 569.2 445.2 539.8 439.8 C 510.4 434.4 486.5 424.2 465.3 418.2 C 444.1 412.2 432.4 407.0 412.4 403.8 C 392.3 400.6 365.4 401.0 345.0 399.0 C 324.6 397.0 302.5 394.5 290.0 392.0 C 277.5 389.5 275.3 388.0 270.0 384.0 C 264.7 380.0 258.0 373.3 258.0 368.0 C 258.0 362.7 264.3 356.0 270.0 352.0 C 275.7 348.0 279.5 346.7 292.0 344.0 C 304.5 341.3 316.1 342.2 345.0 336.0 C 373.9 329.8 434.2 312.6 465.3 306.6 C 496.4 300.6 504.0 303.5 531.8 300.2 C 559.6 296.9 601.5 288.7 631.9 286.8 C 662.3 284.9 691.4 287.4 714.3 288.6 C 737.2 289.8 757.0 293.7 769.1 294.0 C 781.2 294.3 782.5 295.2 786.8 290.4 C 791.0 285.6 792.6 273.6 794.6 265.2 C 796.6 256.8 795.9 248.4 798.5 240.0 C 801.1 231.6 804.7 222.3 810.3 214.8 C 815.9 207.3 823.7 200.4 831.9 195.0 C 840.1 189.6 850.5 184.8 859.3 182.4 C 868.1 180.0 877.6 180.0 884.8 180.6 C 892.0 181.2 894.2 183.4 902.4 186.0 C 910.6 188.6 931.8 192.5 933.8 195.9 Z"
+          fill="#eaf1f6" stroke="#3a5566" stroke-width="2.4" stroke-linejoin="round"/>
+
+    <!-- 尾羽分界 -->
+    <path d="M 398 322 C 352 336, 310 350, 284 360" fill="none" stroke="#b8cbd9" stroke-width="1.3"/>
+    <path d="M 400 346 C 354 358, 312 370, 286 378" fill="none" stroke="#b8cbd9" stroke-width="1.3"/>
+
+    <!-- 翅 -->
+    <ellipse cx="575" cy="337" rx="108" ry="50" transform="rotate(-8 575 337)"
+             fill="#cfdde7" stroke="#8fa9bb" stroke-width="1.8"/>
+    <path d="M 498 318 C 548 303, 610 303, 658 320" fill="none" stroke="#a8c0d1" stroke-width="1.2"/>
+    <path d="M 490 338 C 544 323, 608 325, 660 342" fill="none" stroke="#a8c0d1" stroke-width="1.2"/>
+    <path d="M 494 361 C 544 354, 602 356, 648 369" fill="none" stroke="#a8c0d1" stroke-width="1.2"/>
+
+    <!-- 眼 -->
+    <circle cx="872" cy="205" r="6.5" fill="#1f3543"/>
+    <circle cx="874.5" cy="202.5" r="2" fill="#ffffff"/>
+
+    <!-- 引线 -->
+    <g stroke="#5b7c92" stroke-width="1.2" fill="none">
+      <line x1="860" y1="182" x2="860" y2="118"/>
+      <line x1="798" y1="240" x2="798" y2="118"/>
+      <line x1="632" y1="287" x2="632" y2="118"/>
+      <line x1="930" y1="196" x2="1040" y2="152"/>
+      <line x1="872" y1="205" x2="940" y2="298"/>
+      <line x1="863" y1="347" x2="958" y2="413"/>
+      <line x1="260" y1="370" x2="152" y2="392"/>
+      <line x1="575" y1="360" x2="528" y2="560"/>
+      <line x1="690" y1="494" x2="690" y2="562"/>
+      <line x1="722" y1="514" x2="828" y2="562"/>
+    </g>
+
+    <g fill="#5b7c92">
+      <circle cx="860" cy="182" r="3"/>
+      <circle cx="798" cy="240" r="3"/>
+      <circle cx="632" cy="287" r="3"/>
+      <circle cx="930" cy="196" r="3"/>
+      <circle cx="872" cy="205" r="3"/>
+      <circle cx="863" cy="347" r="3"/>
+      <circle cx="260" cy="370" r="3"/>
+      <circle cx="575" cy="360" r="3"/>
+      <circle cx="690" cy="494" r="3"/>
+      <circle cx="722" cy="514" r="3"/>
+    </g>
+
+    <g font-size="19" fill="#1f3543">
+      <text x="860" y="106" text-anchor="middle">头</text>
+      <text x="798" y="106" text-anchor="middle">颈</text>
+      <text x="632" y="106" text-anchor="middle">背</text>
+      <text x="1052" y="144" text-anchor="start">喙</text>
+      <text x="952" y="310" text-anchor="start">眼</text>
+      <text x="970" y="426" text-anchor="start">胸</text>
+      <text x="132" y="400" text-anchor="middle">尾</text>
+      <text x="528" y="576" text-anchor="middle">翅</text>
+      <text x="690" y="576" text-anchor="middle">腿</text>
+      <text x="840" y="576" text-anchor="start">足</text>
+    </g>
+
+    <text x="600" y="636" text-anchor="middle" font-size="13" fill="#6b7f8c">说明：本图为外形示意，仅标注上列十个部位，不涉及内部器官与生理结构；比例经过简化，不作为品种鉴定依据。</text>
+
+  </g>
+</svg>

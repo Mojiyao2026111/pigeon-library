@@ -1,0 +1,38 @@
+[
+  {
+    "id": "basics",
+    "name": "基础知识",
+    "icon": "book",
+    "desc": "鸽子的分类体系、身体结构、生理特征与常用术语解释。"
+  },
+  {
+    "id": "management",
+    "name": "饲养管理",
+    "icon": "clipboard",
+    "desc": "鸽舍建造、通风光照、日常清洁与四季管理要点。"
+  },
+  {
+    "id": "nutrition",
+    "name": "营养与喂养",
+    "icon": "droplet",
+    "desc": "饲料配比、矿物质与保健砂使用、不同生长阶段的喂养方案。"
+  },
+  {
+    "id": "breeding",
+    "name": "繁殖与育种",
+    "icon": "sprout",
+    "desc": "配对原则、孵化育雏、血统选育与遗传基础知识。"
+  },
+  {
+    "id": "training",
+    "name": "训练与竞翔",
+    "icon": "flag",
+    "desc": "家飞训练、路训节奏、竞翔规则与赛前准备。"
+  },
+  {
+    "id": "health",
+    "name": "健康与疾病预防",
+    "icon": "shield",
+    "desc": "常见疾病识别、防疫消毒、隔离管理与日常健康观察。"
+  }
+]

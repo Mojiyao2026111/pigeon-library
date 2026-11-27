@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="lvTitle lvDesc">
+  <title id="lvTitle">鸽舍通风与笼具布局示意</title>
+  <desc id="lvDesc">鸽舍平面示意图：上下两排鸽笼、中央通道，两侧墙设进风口，屋脊沿线设出风口，箭头表示空气由侧墙进入、经通道汇集后自屋脊排出。</desc>
+
+  <rect width="1200" height="675" fill="#ffffff"/>
+
+  <g font-family="'Noto Sans SC','Source Han Sans SC','Microsoft YaHei','PingFang SC','Hiragino Sans GB',sans-serif">
+
+    <text x="600" y="42" text-anchor="middle" font-size="26" font-weight="600" fill="#1f3543">鸽舍通风与笼具布局（平面示意）</text>
+    <text x="600" y="70" text-anchor="middle" font-size="13" fill="#6b7f8c">俯视平面图，仅示意笼位、通道与进／出风口的相对位置</text>
+
+    <!-- 外墙与内区 -->
+    <rect x="90" y="96" width="1020" height="390" fill="#e6edf2" stroke="#3a5566" stroke-width="2.5"/>
+    <rect x="104" y="110" width="992" height="362" fill="#ffffff"/>
+
+    <!-- 上排鸽笼 -->
+    <rect x="104" y="110" width="992" height="110" fill="#d8e6ef" stroke="#7f9bb0" stroke-width="1.4"/>
+    <line x1="302.4" y1="110" x2="302.4" y2="220" stroke="#7f9bb0" stroke-width="1.1"/>
+    <line x1="500.8" y1="110" x2="500.8" y2="220" stroke="#7f9bb0" stroke-width="1.1"/>
+    <line x1="699.2" y1="110" x2="699.2" y2="220" stroke="#7f9bb0" stroke-width="1.1"/>
+    <line x1="897.6" y1="110" x2="897.6" y2="220" stroke="#7f9bb0" stroke-width="1.1"/>
+
+    <!-- 下排鸽笼 -->
+    <rect x="104" y="320" width="992" height="152" fill="#d8e6ef" stroke="#7f9bb0" stroke-width="1.4"/>
+    <line x1="302.4" y1="320" x2="302.4" y2="472" stroke="#7f9bb0" stroke-width="1.1"/>
+    <line x1="500.8" y1="320" x2="500.8" y2="472" stroke="#7f9bb0" stroke-width="1.1"/>
+    <line x1="699.2" y1="320" x2="699.2" y2="472" stroke="#7f9bb0" stroke-width="1.1"/>
+    <line x1="897.6" y1="320" x2="897.6" y2="472" stroke="#7f9bb0" stroke-width="1.1"/>
+
+    <!-- 中央通道 -->
+    <rect x="104" y="220" width="992" height="100" fill="#f8fbfd"/>
+    <text x="126" y="245" font-size="13" fill="#6b7f8c">中央通道</text>
+
+    <!-- 屋脊排风口 -->
+    <rect x="104" y="256" width="992" height="24" fill="#fdf3ea" stroke="#d08a52" stroke-width="1.4" stroke-dasharray="8 5"/>
+    <text x="600" y="273" text-anchor="middle" font-size="12" fill="#b3703c">屋脊排风口（沿纵向布置）</text>
+
+    <defs>
+      <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 z" fill="#3f7ea8"/>
+      </marker>
+    </defs>
+    <line x1="228" y1="302" x2="448" y2="302" stroke="#3f7ea8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+    <line x1="972" y1="302" x2="752" y2="302" stroke="#3f7ea8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+    <text x="600" y="308" text-anchor="middle" font-size="13" fill="#3f7ea8">气流汇集后自屋脊排出</text>
+
+    <!-- 进风口 -->
+    <rect x="88" y="140" width="18" height="50" fill="#4a90c2" stroke="#2f6b92" stroke-width="1"/>
+    <rect x="88" y="371" width="18" height="50" fill="#4a90c2" stroke="#2f6b92" stroke-width="1"/>
+    <rect x="1094" y="140" width="18" height="50" fill="#4a90c2" stroke="#2f6b92" stroke-width="1"/>
+    <rect x="1094" y="371" width="18" height="50" fill="#4a90c2" stroke="#2f6b92" stroke-width="1"/>
+
+    <line x1="108" y1="165" x2="164" y2="165" stroke="#3f7ea8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+    <line x1="108" y1="396" x2="164" y2="396" stroke="#3f7ea8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+    <line x1="1092" y1="165" x2="1036" y2="165" stroke="#3f7ea8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+    <line x1="1092" y1="396" x2="1036" y2="396" stroke="#3f7ea8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+    <!-- 图例 -->
+    <g font-size="14" fill="#3a5566">
+      <rect x="120" y="520" width="18" height="18" fill="#4a90c2" stroke="#2f6b92" stroke-width="1"/>
+      <text x="148" y="534">进风口（侧墙檐下）</text>
+
+      <rect x="380" y="520" width="18" height="18" fill="#fdf3ea" stroke="#d08a52" stroke-width="1.4" stroke-dasharray="5 4"/>
+      <text x="408" y="534">出风口（屋脊）</text>
+
+      <rect x="610" y="520" width="18" height="18" fill="#d8e6ef" stroke="#7f9bb0" stroke-width="1.1"/>
+      <text x="638" y="534">鸽笼</text>
+
+      <line x1="760" y1="529" x2="800" y2="529" stroke="#3f7ea8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+      <text x="814" y="534">空气流向</text>
+    </g>
+
+    <text x="600" y="592" text-anchor="middle" font-size="14" fill="#6b7f8c">说明：本图仅表达笼位、通道与进／出风口的相对位置及气流方向，不标注尺寸、风速或通风量。</text>
+    <text x="600" y="622" text-anchor="middle" font-size="14" fill="#6b7f8c">实际建造需依据当地气候条件与鸽舍结构另行设计。</text>
+
+  </g>
+</svg>
